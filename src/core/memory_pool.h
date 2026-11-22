@@ -8,7 +8,7 @@ namespace engine::core{
     
     template<typename T, std::size_t N>
     class MemoryPool{
-        static_assert(N <= 0, "Memory pool can't be negative or zero");
+        static_assert(N > 0, "Memory pool can't be negative or zero");
         static_assert(sizeof(T) >= sizeof(void *), "Object storage must fit an instrussive free-list pointer");
 
         //Assure Cache Line align reading
