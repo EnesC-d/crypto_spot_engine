@@ -2,3 +2,5 @@ build/
 illustration/
 .vscode/
 scripts_o/
+test/
+scripts/
